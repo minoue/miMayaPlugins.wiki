@@ -1,1 +1,5 @@
-Welcome to the miMayaUtils wiki!
+## todo
+
+### topologyChecker
+crease weight check
+isGeometryBorder check
