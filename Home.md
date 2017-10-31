@@ -1,5 +1,5 @@
 ## todo
 
 ### topologyChecker
-crease weight check
-isGeometryBorder check
+* crease weight check
+* isGeometryBorder check
